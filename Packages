@@ -947,6 +947,25 @@ Icon: https://apt.002599.xyz/web/icon/cn.zqbb.hello.keyboardport.png
 SileoDepiction: https://apt.002599.xyz/web/cn.zqbb.hello.keyboardport
 
 Package: cn.zqbb.hello.keyboardport
+Architecture: iphoneos-arm64
+Version: 1.1.2
+Section: Tweaks
+Maintainer: zqbb
+Installed-Size: 940
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debs/iphoneos-arm64/cn.zqbb.hello.keyboardport_1.1.2_iphoneos-arm64_20261210-1942_640cfd966bb3f69cca08694f1e7ce3bf25c5dc0e17d6bb9ed09418c88a3d1460.deb
+Size: 251202
+MD5sum: 9b0c22cc8128c55536d677126e7bf890
+SHA1: c59abf308445e197fbbff2fc87d40b13c2a87e75
+SHA256: 640cfd966bb3f69cca08694f1e7ce3bf25c5dc0e17d6bb9ed09418c88a3d1460
+SHA512: c19b11716d1d533e7cbaebd4d1fbfa1b651d568d1c0545b4f0ca5b9c25324f93000d1552101e76fa4ad9c9297db38bdc3ad85d46bc90390a3bc14c8748719141
+Description: 独立下载可编辑雾凇词表，再与本机系统基础词库离线合并
+Name: HelloKeyboardPort
+Author: zqbb
+Icon: https://apt.002599.xyz/web/icon/cn.zqbb.hello.keyboardport.png
+SileoDepiction: https://apt.002599.xyz/web/cn.zqbb.hello.keyboardport
+
+Package: cn.zqbb.hello.keyboardport
 Architecture: iphoneos-arm64e
 Version: 1.1.1
 Section: Tweaks
@@ -959,6 +978,25 @@ MD5sum: f4321eda23fd09354388a9ed307bac83
 SHA1: db7f57b21a07abf3874bd0767ab38dcd8a0dea77
 SHA256: fa5ed140b4c228a9af736e5c4133e0523f0565e660c1dbe7347c8563e944c8a7
 SHA512: 8c096dd524346192a83cbd60b492f07eee50a4f975e582fb6a1791d85134a7ccadec988c27ff2ba193501e9f77eda73c2169652932e63e35db3063a834dac90d
+Description: 独立下载可编辑雾凇词表，再与本机系统基础词库离线合并
+Name: HelloKeyboardPort
+Author: zqbb
+Icon: https://apt.002599.xyz/web/icon/cn.zqbb.hello.keyboardport.png
+SileoDepiction: https://apt.002599.xyz/web/cn.zqbb.hello.keyboardport
+
+Package: cn.zqbb.hello.keyboardport
+Architecture: iphoneos-arm64e
+Version: 1.1.2
+Section: Tweaks
+Maintainer: zqbb
+Installed-Size: 940
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debs/iphoneos-arm64e/cn.zqbb.hello.keyboardport_1.1.2_iphoneos-arm64e_20261210-1942_421f81ed8d2c9c252cde5dce96d88651588a5e0429b4c2c11e756b45ea15f937.deb
+Size: 250430
+MD5sum: 356458778c734f197bee9840aa1e0ca9
+SHA1: 18daa6a4c286e237574180e34a4e90fcb1c4daa7
+SHA256: 421f81ed8d2c9c252cde5dce96d88651588a5e0429b4c2c11e756b45ea15f937
+SHA512: 4577ff6336dc647db77938d0974d2f8cbec84a1a537f0175e2741265c40b622c0f4895b7d416b172e45e903ab7b69481f9d3bff726bef920926a3feb6769f48f
 Description: 独立下载可编辑雾凇词表，再与本机系统基础词库离线合并
 Name: HelloKeyboardPort
 Author: zqbb
@@ -1135,6 +1173,25 @@ Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.quick.panel.png
 SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.quick.panel
 
 Package: cn.zqbb.hello.quick.panel
+Architecture: iphoneos-arm64
+Version: 1.5.0-5
+Section: zqbb Tweaks
+Maintainer: zqbb
+Installed-Size: 26168
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/iphoneos-arm64/cn.zqbb.hello.quick.panel_1.5.0-5_iphoneos-arm64_20261210-1942_1b6b0a6e7cf680e2d582844e66d85eb74802ff2828667516638df297197e1c15.deb
+Size: 6972956
+MD5sum: 2877cb7193fa70ffbed203f46d3abfd6
+SHA1: 9ca86c3814c9f5f6c2298bcdd6a8132b53cd334b
+SHA256: 1b6b0a6e7cf680e2d582844e66d85eb74802ff2828667516638df297197e1c15
+SHA512: d4f2962048f0655718b882c3e2bcc916608105416e0fd1c81e0af2e80a546c0b7d3574abbb8b23d789159f4eebbadc780c65264557b60ed2a6b85e1294dde994
+Description: 快捷面板~
+Name: Hello QuickPanel
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.quick.panel.png
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.quick.panel
+
+Package: cn.zqbb.hello.quick.panel
 Architecture: iphoneos-arm64e
 Version: 1.5.0-2
 Section: zqbb Tweaks
@@ -1166,6 +1223,25 @@ MD5sum: 7a9c2cf70f1281c64ac0a1d3b39314ee
 SHA1: ea62b48909df78922a760e2c573db8d9c757ad8b
 SHA256: ce10e5da8c9e95e5ee526f74c3892f7a585350712412c73af0b22a030552fa9c
 SHA512: 569d4cb5ae6badba9108c33b68c94db0341df6741283b8096bd31eed8cdc6bc36e10ffced232ea87fa8cc920c5b2762ed3dce4b39b751d67185f15ebf92d8c6e
+Description: 快捷面板~
+Name: Hello QuickPanel
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.quick.panel.png
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.quick.panel
+
+Package: cn.zqbb.hello.quick.panel
+Architecture: iphoneos-arm64e
+Version: 1.5.0-5
+Section: zqbb Tweaks
+Maintainer: zqbb
+Installed-Size: 25944
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/iphoneos-arm64e/cn.zqbb.hello.quick.panel_1.5.0-5_iphoneos-arm64e_20261210-1942_025a9c49d9a525b609ef5678ce35f993a655f327d76aa774c1d09a01523d85d7.deb
+Size: 6902084
+MD5sum: b23e1f78788de98966c36fbbf8d8d6d5
+SHA1: 544e9d84526fb9f5a2dd5da7f90018b1d5210a3a
+SHA256: 025a9c49d9a525b609ef5678ce35f993a655f327d76aa774c1d09a01523d85d7
+SHA512: c95997c7d04ab044696b393b81bfb7d7daa1b673a2bebd33be8aecc26d1e6e68af3744f07e00d67de8564d8d555d66364da50f74faf04db7b6432815af8489c8
 Description: 快捷面板~
 Name: Hello QuickPanel
 Author: zqbb
