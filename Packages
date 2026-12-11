@@ -1192,6 +1192,25 @@ Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.quick.panel.png
 SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.quick.panel
 
 Package: cn.zqbb.hello.quick.panel
+Architecture: iphoneos-arm64
+Version: 1.5.0-6
+Section: zqbb Tweaks
+Maintainer: zqbb
+Installed-Size: 27764
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/iphoneos-arm64/cn.zqbb.hello.quick.panel_1.5.0-6_iphoneos-arm64_20261211-1013_fb2164cb4ee7b98dd8f0e5ac94a7001d0a515951f4ac492d0ef4c6c8b7dde080.deb
+Size: 7369492
+MD5sum: 262debf6734d1d1b385442df33379759
+SHA1: 216804536fd857fb42fc9ce452782750af9eda8b
+SHA256: fb2164cb4ee7b98dd8f0e5ac94a7001d0a515951f4ac492d0ef4c6c8b7dde080
+SHA512: c157b33dfa59841bd4d495d51f4d27522392ade5765875dffd64d2ce7c54f86952c0bd8fe88171f61e95d4b95a5044856b317ca9d6e9e8d0f0d759664b02e50e
+Description: 快捷面板~
+Name: Hello QuickPanel
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.quick.panel.png
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.quick.panel
+
+Package: cn.zqbb.hello.quick.panel
 Architecture: iphoneos-arm64e
 Version: 1.5.0-2
 Section: zqbb Tweaks
@@ -1242,6 +1261,25 @@ MD5sum: b23e1f78788de98966c36fbbf8d8d6d5
 SHA1: 544e9d84526fb9f5a2dd5da7f90018b1d5210a3a
 SHA256: 025a9c49d9a525b609ef5678ce35f993a655f327d76aa774c1d09a01523d85d7
 SHA512: c95997c7d04ab044696b393b81bfb7d7daa1b673a2bebd33be8aecc26d1e6e68af3744f07e00d67de8564d8d555d66364da50f74faf04db7b6432815af8489c8
+Description: 快捷面板~
+Name: Hello QuickPanel
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.quick.panel.png
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.quick.panel
+
+Package: cn.zqbb.hello.quick.panel
+Architecture: iphoneos-arm64e
+Version: 1.5.0-6
+Section: zqbb Tweaks
+Maintainer: zqbb
+Installed-Size: 27684
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/iphoneos-arm64e/cn.zqbb.hello.quick.panel_1.5.0-6_iphoneos-arm64e_20261211-1013_84f4e246b5c410b71170b8865b658da385f8a3bb047cee80fdf069327621d244.deb
+Size: 7349172
+MD5sum: f36ed37348651a48ef8293bdf573d591
+SHA1: 800ce6b81a09995432f19978212e7a7b5da75a6b
+SHA256: 84f4e246b5c410b71170b8865b658da385f8a3bb047cee80fdf069327621d244
+SHA512: 8c6c35963da175eec65c2841d14be6f3d59de86ee09169c78f8b468ed5994f81ce189222de1ec5ece64a77a62e871afdfe18996c4d4ad74594f2bda4e7f416d9
 Description: 快捷面板~
 Name: Hello QuickPanel
 Author: zqbb
@@ -2334,6 +2372,29 @@ MD5sum: b3bc42142c17d8e6f90f83da7c7acf06
 SHA1: 99676d4a4e9e8c380e17f798f973ed2b495cff8c
 SHA256: ba6997d4492e66381d2e7d6bdf07e11a012b172a3a25134835f3f1b20d4a76cd
 SHA512: 172e1785576d8c1c7f6f5228cc513e5ab4c7129ad065626b1e3e12488adf9c6e85c290407d3c1311561fbef8756aaf634854be8c7eb6cbd15a9dd3555ecadacd
+Description: libhooker engine, tweak loader and safe mode for iOS 16+ roothide
+Name: libhooker (roothide port)
+Author: CoolStar and contributors
+Icon: https://apt.002599.xyz/web/icon/org.coolstar.libhooker.png
+SileoDepiction: https://apt.002599.xyz/web/org.coolstar.libhooker
+
+Package: org.coolstar.libhooker
+Architecture: iphoneos-arm64e
+Version: 1.6.9-25+roothide
+Priority: optional
+Section: Tweak Injection
+Maintainer: libhooker roothide port contributors
+Installed-Size: 580
+Provides: ellekit (= 1.2-3), mobilesubstrate (= 99)
+Depends: firmware (>= 16.0), firmware (<< 18.0), roothide
+Conflicts: ellekit, mobilesubstrate, com.ex.substitute, science.xnu.substitute, com.saurik.substrate.safemode
+Replaces: ellekit, mobilesubstrate, com.ex.libsubstitute
+Filename: ./debs/iphoneos-arm64e/org.coolstar.libhooker_1.6.9-25+roothide_iphoneos-arm64e_20261211-1013_5dda46e7f7bdfdbd00b7106dc1852a149de5418f9048f28d338f520c955430df.deb
+Size: 49564
+MD5sum: 2ff7aa3a3ee56bc7451193d4a2150ecd
+SHA1: 14a6bfa180c1dfa8ccd1fe1fec51d48e88905079
+SHA256: 5dda46e7f7bdfdbd00b7106dc1852a149de5418f9048f28d338f520c955430df
+SHA512: 9d1fcae3664a665f7ed7162841576f85f2b14a3e4d69c7fef321f3f07a57a8ac6f2f220105693a55cbb1a9fdf23131f23bc32bee24217bba4728c58118531b94
 Description: libhooker engine, tweak loader and safe mode for iOS 16+ roothide
 Name: libhooker (roothide port)
 Author: CoolStar and contributors
