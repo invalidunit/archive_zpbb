@@ -1276,6 +1276,25 @@ Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.quick.panel.png
 SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.quick.panel
 
 Package: cn.zqbb.hello.quick.panel
+Architecture: iphoneos-arm64
+Version: 1.6.0-1
+Section: zqbb Tweaks
+Maintainer: zqbb
+Installed-Size: 28044
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.libsandy
+Filename: ./debs/iphoneos-arm64/cn.zqbb.hello.quick.panel_1.6.0-1_iphoneos-arm64_20261212-2042_d716c1b159c465874a3f9de3d1e3ef6ec6e2c85af28262629c6b2235e0846b1d.deb
+Size: 7446690
+MD5sum: 704040c5b068dd0ac4ded96aec2b975c
+SHA1: 58b13ec1fdaac71493428bc82fa338e2153bc34c
+SHA256: d716c1b159c465874a3f9de3d1e3ef6ec6e2c85af28262629c6b2235e0846b1d
+SHA512: 983029cc208eaae44edc2b52854d63b674e2d93f6c1d54ca05db3e9d43be31d05c5479a360e8c783b695db17a9f2d0bd426e6befd48a7465439afeb85520e210
+Description: 快捷面板~
+Name: Hello QuickPanel
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.quick.panel.png
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.quick.panel
+
+Package: cn.zqbb.hello.quick.panel
 Architecture: iphoneos-arm64e
 Version: 1.5.0-2
 Section: zqbb Tweaks
@@ -1364,6 +1383,25 @@ MD5sum: ba1c69833551c4564b650fe79d60305a
 SHA1: 0562d0f3a67afb98b7ad090a9693021d0a499774
 SHA256: 3e489c70deaca348904b0288af8822d36a02a8d7e7772c142654689445a60743
 SHA512: fd4148165b03d9c963ea2981203ea2a61086836f4f9d815ab3397884ed0c3614096ad3a3c7f7369502245b1e64b937fda044a00ffe5d4f756ab234f56189c969
+Description: 快捷面板~
+Name: Hello QuickPanel
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.quick.panel.png
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.quick.panel
+
+Package: cn.zqbb.hello.quick.panel
+Architecture: iphoneos-arm64e
+Version: 1.6.0-1
+Section: zqbb Tweaks
+Maintainer: zqbb
+Installed-Size: 27900
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.libsandy
+Filename: ./debs/iphoneos-arm64e/cn.zqbb.hello.quick.panel_1.6.0-1_iphoneos-arm64e_20261212-2042_8fd5003f6d9ad9569a0a327e723c19c22a76b7cf9780a762dff0aa839fb9d59e.deb
+Size: 7415376
+MD5sum: a08314e7fda12515e8c887ed82a4e122
+SHA1: 82f152b70efafc1d0c9fc5e8495bf0aaf6124d97
+SHA256: 8fd5003f6d9ad9569a0a327e723c19c22a76b7cf9780a762dff0aa839fb9d59e
+SHA512: 880fd49fb1ee05ab6e7115cdc8f3455fc31bd159e1fd8f332b4973afaf13ac670717ddbc2d8b6b4dd17ef066494367a7eedad75cecf2db69aba27cafa6d4f2d2
 Description: 快捷面板~
 Name: Hello QuickPanel
 Author: zqbb
