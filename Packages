@@ -438,6 +438,29 @@ Architecture: iphoneos-arm64
 Version: 3.3.3-8
 Section: zqbb Tweaks
 Maintainer: zqbb
+Installed-Size: 5508
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 15.0), preferenceloader, com.opa334.altlist
+Conflicts: cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz
+Filename: ./debs/iphoneos-arm64/cn.zqbb.fix120hz_3.3.3-8_iphoneos-arm64_20261216-1757_0664b42adadfb2cc229459137be4381d4227d36f18ff4b0b3f8ce21c11bde5f2.deb
+Size: 1556052
+MD5sum: 375c086ef01c40262e0ef78bffcf5b65
+SHA1: 571645d4604069b1afbcd68fabe9e991f2b2c148
+SHA256: 0664b42adadfb2cc229459137be4381d4227d36f18ff4b0b3f8ce21c11bde5f2
+SHA512: 3f5caa8a292be0de433f5b8021010613e49963b04154dd58081ca715537b6429e1e98274fa76a31ac0db3c61e362b0160b4666b0e7b9af42de41f264a0877ae5
+Description:
+ - Unlock dynamic refresh rate from 80hz to 120hz
+ - .
+ - 解锁动态刷新率80hz到120hz.
+Name: Hello 120Hz
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.fix120hz
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.fix120hz
+
+Package: cn.zqbb.fix120hz
+Architecture: iphoneos-arm64
+Version: 3.3.3-8
+Section: zqbb Tweaks
+Maintainer: zqbb
 Installed-Size: 9116
 Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 15.0), preferenceloader, com.opa334.altlist
 Conflicts: cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz
@@ -723,6 +746,29 @@ MD5sum: 71206a5c01c6941f154c7e91afee98d0
 SHA1: f5e846f84d52dbc43d9e321e274aa8d71de42791
 SHA256: 2e16b154cb37e806b90412c4e108688122e474fa7f4027911ed3eb1cb79b3fd5
 SHA512: 898bc0ac78f383b6ac60dba5f046e8981469f1baa52632ab39410d9617f2db9188b5eeaf6d38c9bda4724e222dcadf382b244bb124ea34977282392e4c530b69
+Description:
+ - Unlock dynamic refresh rate from 80hz to 120hz
+ - .
+ - 解锁动态刷新率80hz到120hz.
+Name: Hello 120Hz
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.fix120hz
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.fix120hz
+
+Package: cn.zqbb.fix120hz
+Architecture: iphoneos-arm64e
+Version: 3.3.3-8
+Section: zqbb Tweaks
+Maintainer: zqbb
+Installed-Size: 5556
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 15.0), preferenceloader, com.opa334.altlist
+Conflicts: cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz
+Filename: ./debs/iphoneos-arm64e/cn.zqbb.fix120hz_3.3.3-8_iphoneos-arm64e_20261216-1757_78b1693431eb611eba916a0821bd172b9f4c6d4195e2319a139fd355dd60c834.deb
+Size: 1561236
+MD5sum: badaece0d66d7e674a8a727350c108b4
+SHA1: c24b5beda210da86c46ff490d6f9b0f57e158e0e
+SHA256: 78b1693431eb611eba916a0821bd172b9f4c6d4195e2319a139fd355dd60c834
+SHA512: bbdf78349a9626abaf353d9a38f6f52a7c8fc8ea1fdb20920c09178437343056b62f2c3ba1d7f8591605ec7620e0e8541c29f2ec8a4734b5cc33cadf256274b9
 Description:
  - Unlock dynamic refresh rate from 80hz to 120hz
  - .
@@ -1046,6 +1092,26 @@ Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.keyboard.ai.png
 SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.keyboard.ai
 
 Package: cn.zqbb.hello.keyboard.ai
+Architecture: iphoneos-arm
+Version: 6.8.0-6
+Section: zqbb Tweaks
+Maintainer: zqbb
+Installed-Size: 31028
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.zqbb.hello.keyboard.ai
+Filename: ./debs/iphoneos-arm/cn.zqbb.hello.keyboard.ai_6.8.0-6_iphoneos-arm_20261216-1757_94710ad5e12eecf06b6c191bac6ef99b9e3aaedb255132da59471a4e761055f7.deb
+Size: 7743648
+MD5sum: dc2f294b4f93a14e540a41196ba63e97
+SHA1: 13f0ed066eb4a46430b28402807bbeb7b01f0215
+SHA256: 94710ad5e12eecf06b6c191bac6ef99b9e3aaedb255132da59471a4e761055f7
+SHA512: f1d21660b6ae7ab95a4a800df2a2d827c11441d68c6ac501dd8c54abc153daaa8b839283d6aeca43fc0c737f4575548ab347a44358a49968aa49c25b9d9d049b
+Description: Quickly activate AI mode.
+Name: Hello 键盘侠 (iOS14)
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.keyboard.ai.png
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.keyboard.ai
+
+Package: cn.zqbb.hello.keyboard.ai
 Architecture: iphoneos-arm64
 Version: 6.6.6-10
 Section: zqbb Tweaks
@@ -1086,6 +1152,26 @@ Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.keyboard.ai.png
 SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.keyboard.ai
 
 Package: cn.zqbb.hello.keyboard.ai
+Architecture: iphoneos-arm64
+Version: 6.8.0-6
+Section: zqbb Tweaks
+Maintainer: zqbb
+Installed-Size: 30948
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.zqbb.hello.keyboard.ai
+Filename: ./debs/iphoneos-arm64/cn.zqbb.hello.keyboard.ai_6.8.0-6_iphoneos-arm64_20261216-1757_f8480d89c991094e5ff0580dff245ef44fd289176504716b1d358d6b0df2a1c7.deb
+Size: 7672412
+MD5sum: e2879ca8641f4efd6a45f65abdeb149a
+SHA1: 8f381370e90b6f23b4a10fbde4f1b11076d5ff9c
+SHA256: f8480d89c991094e5ff0580dff245ef44fd289176504716b1d358d6b0df2a1c7
+SHA512: 9970c8d0a2c709304b183dd0b57a14cbd2d4e7421c08d049dcf84dabd78672e8f43387df8dacbbd0d4cc5a72d3dc5032da8ecc665b32bb9a6933532dea52b228
+Description: Quickly activate AI mode.
+Name: Hello 键盘侠 (rootless)
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.keyboard.ai.png
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.keyboard.ai
+
+Package: cn.zqbb.hello.keyboard.ai
 Architecture: iphoneos-arm64e
 Version: 6.6.6-10
 Section: zqbb Tweaks
@@ -1119,6 +1205,26 @@ MD5sum: 6ee91825eb168130c49ce298a2599841
 SHA1: 9cb5432d0ab1d3db41335490b04c21196b0d9b58
 SHA256: 02cd6f750dd2347f65a8177e23757a96f5bd5d686f50eda275594f1d0e6200d0
 SHA512: 72353f6b6a0e18e3ef8ba7754768e33ba68b8eda221a71b881b2d2eb95763c55bdc83ff5183037d06f808f955b9077023a38885c215921ba5c04f38553c2d7b0
+Description: Quickly activate AI mode.
+Name: Hello 键盘侠 (roothide)
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.keyboard.ai.png
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.keyboard.ai
+
+Package: cn.zqbb.hello.keyboard.ai
+Architecture: iphoneos-arm64e
+Version: 6.8.0-6
+Section: zqbb Tweaks
+Maintainer: zqbb
+Installed-Size: 30452
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.zqbb.hello.keyboard.ai
+Filename: ./debs/iphoneos-arm64e/cn.zqbb.hello.keyboard.ai_6.8.0-6_iphoneos-arm64e_20261216-1757_7ea24ad137ae3faeec54ee5858adc98257eace590f65b35163a74daf716f08b9.deb
+Size: 7635324
+MD5sum: 16e610fd3addf5ed2bb8b19082ab1018
+SHA1: cb9b34b0c749a7638a39747e7fcfd060ffdcc83b
+SHA256: 7ea24ad137ae3faeec54ee5858adc98257eace590f65b35163a74daf716f08b9
+SHA512: 72bd5b57d021cd63fe3796e3f50f4188c079ef589adfd1900c70a20d238fb5b68ac6eaa410577e74cdc1489fef4a5ddae23781e63664998e903ff255e3383eb0
 Description: Quickly activate AI mode.
 Name: Hello 键盘侠 (roothide)
 Author: zqbb
@@ -1504,6 +1610,25 @@ Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.quick.panel.png
 SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.quick.panel
 
 Package: cn.zqbb.hello.quick.panel
+Architecture: iphoneos-arm64
+Version: 1.6.0-6
+Section: zqbb Tweaks
+Maintainer: zqbb
+Installed-Size: 17528
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.libsandy
+Filename: ./debs/iphoneos-arm64/cn.zqbb.hello.quick.panel_1.6.0-6_iphoneos-arm64_20261216-1757_bfd736a920a7635ba4ed4244a0d3037a38b02f7f101af2e7d73863dbc0c73e21.deb
+Size: 4631014
+MD5sum: 8f75f10492c8f49b4f2f6acbe33039c3
+SHA1: 288f5767418eb6e664e5789f56c077c9fb6c2deb
+SHA256: bfd736a920a7635ba4ed4244a0d3037a38b02f7f101af2e7d73863dbc0c73e21
+SHA512: cd02661d65a428f6d52856ec0220257ff523b623e839cbab9617f522a173b774d0733b86044b28826647c5574be7dad6f86e199b779a995e76a4cd189c1c3577
+Description: 快捷面板~
+Name: Hello QuickPanel
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.quick.panel.png
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.quick.panel
+
+Package: cn.zqbb.hello.quick.panel
 Architecture: iphoneos-arm64e
 Version: 1.5.0-2
 Section: zqbb Tweaks
@@ -1668,6 +1793,25 @@ MD5sum: b77c783fd1f78060bacdc418eca0f11b
 SHA1: 0081a0a0c7791abc6a6c3cbfdf9c7309958763f9
 SHA256: b82983a7e81869d97c54ec02748a42d60a8e61188062061b23aaaccf3ad7c8a2
 SHA512: a1a728e26c0d5a82e101ea8e1b5967e4c63972d65dd1549b555d44ded199c3650e7b9ca48018a4ad39252f07e5a8f09986d073f557d642c22da545b055bc318d
+Description: 快捷面板~
+Name: Hello QuickPanel
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.quick.panel.png
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.quick.panel
+
+Package: cn.zqbb.hello.quick.panel
+Architecture: iphoneos-arm64e
+Version: 1.6.0-6
+Section: zqbb Tweaks
+Maintainer: zqbb
+Installed-Size: 17488
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.libsandy
+Filename: ./debs/iphoneos-arm64e/cn.zqbb.hello.quick.panel_1.6.0-6_iphoneos-arm64e_20261216-1757_960b2f51e457cdbe6f9a25da0de2d9edf6b584329a29e59ba9e218a50b6056ba.deb
+Size: 4617596
+MD5sum: 19b3cffcedfeaebf9f68aa1a668985d9
+SHA1: 08c0a979f8b5514896ad96404d5b36ac57176f28
+SHA256: 960b2f51e457cdbe6f9a25da0de2d9edf6b584329a29e59ba9e218a50b6056ba
+SHA512: f0ec7ff748905251f806b9cdb8e7eec72486f61b74bb06645dbfd07597c52fee9885cceaa6d5f9a14dce244fbf11ada834d7b61fe2688e2a200946917661e3c9
 Description: 快捷面板~
 Name: Hello QuickPanel
 Author: zqbb
