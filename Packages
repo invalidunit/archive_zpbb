@@ -1112,6 +1112,26 @@ Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.keyboard.ai.png
 SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.keyboard.ai
 
 Package: cn.zqbb.hello.keyboard.ai
+Architecture: iphoneos-arm
+Version: 6.8.0-8
+Section: zqbb Tweaks
+Maintainer: zqbb
+Installed-Size: 30980
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.zqbb.hello.keyboard.ai
+Filename: ./debs/iphoneos-arm/cn.zqbb.hello.keyboard.ai_6.8.0-8_iphoneos-arm_20261217-1257_1714e359d258675789186ab46cdfe97ae256c9fd90e2d4a342f56b6f58c9cc98.deb
+Size: 7868048
+MD5sum: c6dc81b27b528b5bb3945c48d8191653
+SHA1: 2c6068f877178fd401b1af4220b686d35a4efde0
+SHA256: 1714e359d258675789186ab46cdfe97ae256c9fd90e2d4a342f56b6f58c9cc98
+SHA512: 81a41b9f7b9c901fb05fe0e50b2a3129d0ee67f8a634efa1dd14f807b475de2ba25b7b35800b4dbdb162cc149fd1010e4f8574e448ac0536b98aa481bd509b81
+Description: Quickly activate AI mode.
+Name: Hello 键盘侠 (iOS14)
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.keyboard.ai.png
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.keyboard.ai
+
+Package: cn.zqbb.hello.keyboard.ai
 Architecture: iphoneos-arm64
 Version: 6.6.6-10
 Section: zqbb Tweaks
@@ -1172,6 +1192,26 @@ Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.keyboard.ai.png
 SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.keyboard.ai
 
 Package: cn.zqbb.hello.keyboard.ai
+Architecture: iphoneos-arm64
+Version: 6.8.0-8
+Section: zqbb Tweaks
+Maintainer: zqbb
+Installed-Size: 30888
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.zqbb.hello.keyboard.ai
+Filename: ./debs/iphoneos-arm64/cn.zqbb.hello.keyboard.ai_6.8.0-8_iphoneos-arm64_20261217-1257_b0cee83781395896e03d25797b5e61c0b70ea0e07174c51ec6ebc0f17102054b.deb
+Size: 7854076
+MD5sum: c990fcc3034027f2b306f7189aa06c85
+SHA1: a181f5a9ccf4d9c190c948cf85bc8df3609b502d
+SHA256: b0cee83781395896e03d25797b5e61c0b70ea0e07174c51ec6ebc0f17102054b
+SHA512: ad753df66f578580da28edc26b0d4fb1c78e8e9ffaf4791e1b98cda7cff233e6aa33694cb2e4547653db91aec9de86fc8c9cfbe2bc87ec1c70e57c524ec61fe8
+Description: Quickly activate AI mode.
+Name: Hello 键盘侠 (rootless)
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.keyboard.ai.png
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.keyboard.ai
+
+Package: cn.zqbb.hello.keyboard.ai
 Architecture: iphoneos-arm64e
 Version: 6.6.6-10
 Section: zqbb Tweaks
@@ -1225,6 +1265,26 @@ MD5sum: 16e610fd3addf5ed2bb8b19082ab1018
 SHA1: cb9b34b0c749a7638a39747e7fcfd060ffdcc83b
 SHA256: 7ea24ad137ae3faeec54ee5858adc98257eace590f65b35163a74daf716f08b9
 SHA512: 72bd5b57d021cd63fe3796e3f50f4188c079ef589adfd1900c70a20d238fb5b68ac6eaa410577e74cdc1489fef4a5ddae23781e63664998e903ff255e3383eb0
+Description: Quickly activate AI mode.
+Name: Hello 键盘侠 (roothide)
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.keyboard.ai.png
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.keyboard.ai
+
+Package: cn.zqbb.hello.keyboard.ai
+Architecture: iphoneos-arm64e
+Version: 6.8.0-8
+Section: zqbb Tweaks
+Maintainer: zqbb
+Installed-Size: 30532
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.zqbb.hello.keyboard.ai
+Filename: ./debs/iphoneos-arm64e/cn.zqbb.hello.keyboard.ai_6.8.0-8_iphoneos-arm64e_20261217-1257_225aaa6aab0b32d30616da9520946408f2b870d821786eadea1323aaa2479cbe.deb
+Size: 7769564
+MD5sum: ab7925ca1874502fdd0d0694d8a50c54
+SHA1: 37f6f50ed69338e7820d1790912c5d5bc0bb67e0
+SHA256: 225aaa6aab0b32d30616da9520946408f2b870d821786eadea1323aaa2479cbe
+SHA512: 95547369a5e3190e016e0e3c97de69ad189ebadd22980a2a95bcc806f2c074dae4241baa48a32f0d8e216a4e4989c0bf041741416ba7a7e29559ae395d64b622
 Description: Quickly activate AI mode.
 Name: Hello 键盘侠 (roothide)
 Author: zqbb
@@ -1873,6 +1933,44 @@ Author: zqbb
 Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.helloarea
 SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.helloarea
 
+Package: cn.zqbb.hellomarkup
+Architecture: iphoneos-arm64
+Version: 1.0.13
+Section: Tweaks
+Maintainer: zqbb
+Installed-Size: 612
+Depends: mobilesubstrate, firmware (>= 15.0), cn.zqbb.hello.keyboard.ai | com.zqbb.hello.keyboard.ai
+Filename: ./debs/iphoneos-arm64/cn.zqbb.hellomarkup_1.0.13_iphoneos-arm64_20261217-1257_34c68323439b8dfea8da45c5fc988b47d448e018307baa6aa584628743000bd8.deb
+Size: 137404
+MD5sum: ceaafdc5622078a7092985fc0c25c622
+SHA1: 94be51f809818aeb50c0377b8b4b5adc92a04f4d
+SHA256: 34c68323439b8dfea8da45c5fc988b47d448e018307baa6aa584628743000bd8
+SHA512: 18006964323b41bbf6d667e0c2801d48bc52c5dc2065990d9923f3360c18a5d287342f8c0010e864cb93e3149f3992219368e6f689cd2cb44e554bc5ad0622e3
+Description: 在 HelloKbAI 全屏截图和选区中添加箭头、文字、矩形和马赛克。
+Name: HelloMarkup
+Author: zqbb
+Icon: https://apt.002599.xyz/web/icon/cn.zqbb.hellomarkup.png
+SileoDepiction: https://apt.002599.xyz/web/cn.zqbb.hellomarkup
+
+Package: cn.zqbb.hellomarkup
+Architecture: iphoneos-arm64e
+Version: 1.0.13
+Section: Tweaks
+Maintainer: zqbb
+Installed-Size: 612
+Depends: mobilesubstrate, firmware (>= 15.0), cn.zqbb.hello.keyboard.ai | com.zqbb.hello.keyboard.ai
+Filename: ./debs/iphoneos-arm64e/cn.zqbb.hellomarkup_1.0.13_iphoneos-arm64e_20261217-1257_0992447b6ebfbfa603d40264186b742797a1c8dbd2f0bc11c61f98421fd9fd4f.deb
+Size: 133628
+MD5sum: 87379eca70ca0e007b03b4a4ae51c142
+SHA1: c339d837477479871f0db19e6a1aabee0edf1c6a
+SHA256: 0992447b6ebfbfa603d40264186b742797a1c8dbd2f0bc11c61f98421fd9fd4f
+SHA512: b97a288c95a2a8342580b3b65dcba0173c2b39ea96f976645ab37e97d46395529f747ad2bdb9f93a29d44134c1d6ae7a7692431af78ca6a909111424da75ee6f
+Description: 在 HelloKbAI 全屏截图和选区中添加箭头、文字、矩形和马赛克。
+Name: HelloMarkup
+Author: zqbb
+Icon: https://apt.002599.xyz/web/icon/cn.zqbb.hellomarkup.png
+SileoDepiction: https://apt.002599.xyz/web/cn.zqbb.hellomarkup
+
 Package: cn.zqbb.hellopay
 Architecture: iphoneos-arm64
 Version: 1.0.2
@@ -2463,6 +2561,44 @@ Name: JailFools
 Author: zqbb <zqbbzz@gmail.com>
 SileoDepiction: https://apt.002599.xyz/web/cn.zqbb.jailfools
 Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.jailfools.png
+
+Package: cn.zqbb.novakeylite
+Architecture: iphoneos-arm64
+Version: 1.3.0
+Section: Tweaks
+Maintainer: zqbb
+Installed-Size: 856
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: ./debs/iphoneos-arm64/cn.zqbb.novakeylite_1.3.0_iphoneos-arm64_20261217-1257_5c7327e5c0459f5d59af2c0e12e27e54069f85e5b84c2d373ebd2b60b5f789b4.deb
+Size: 154954
+MD5sum: 6f1a7e282af5b05dc51e97f1b1ce8f15
+SHA1: 69e8f56f2552d4e918c549f4f2ff8a5240118e76
+SHA256: 5c7327e5c0459f5d59af2c0e12e27e54069f85e5b84c2d373ebd2b60b5f789b4
+SHA512: 4702c32f0bef807691080de25f80eed9e59a8c87bf5ebb28b0439e98104fbdb7a0e5d0cfab92f5afe5a812db13b194ad67bd1163364e192ff4a8868a5a0a19fe
+Description: 自定义系统键盘快捷栏，支持逐键手势、文本编辑和可选的 HelloKbAI 人物菜单。
+Name: Hello NovaKeyLite
+Author: zqbb
+Icon: https://apt.002599.xyz/web/icon/cn.zqbb.novakeylite.png
+SileoDepiction: https://apt.002599.xyz/web/cn.zqbb.novakeylite
+
+Package: cn.zqbb.novakeylite
+Architecture: iphoneos-arm64e
+Version: 1.3.0
+Section: Tweaks
+Maintainer: zqbb
+Installed-Size: 856
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: ./debs/iphoneos-arm64e/cn.zqbb.novakeylite_1.3.0_iphoneos-arm64e_20261217-1257_4af9d364dc82677fc947945d80c6d24f490fba62b598d2a9564e33cde3e9bb25.deb
+Size: 154932
+MD5sum: 6792843310f9a84cd47829ec82d6c23b
+SHA1: e2551d9a8aef0372d0a25bcd0a609aa567b15655
+SHA256: 4af9d364dc82677fc947945d80c6d24f490fba62b598d2a9564e33cde3e9bb25
+SHA512: 634d3aa897643c7fabdec175a9b5fe1be73b56c11484da927ceb8f515c80c6dabe43abc4e2345fe6af7a99529b2fc1df1c26f5fd91e654cb9a08482c625c4bc5
+Description: 自定义系统键盘快捷栏，支持逐键手势、文本编辑和可选的 HelloKbAI 人物菜单。
+Name: Hello NovaKeyLite
+Author: zqbb
+Icon: https://apt.002599.xyz/web/icon/cn.zqbb.novakeylite.png
+SileoDepiction: https://apt.002599.xyz/web/cn.zqbb.novakeylite
 
 Package: cn.zqbb.orzfolder
 Architecture: iphoneos-arm64
