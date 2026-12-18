@@ -1051,6 +1051,25 @@ Author: zqbb
 Icon: https://apt.002599.xyz/web/icon/cn.zqbb.hello.jailport.png
 SileoDepiction: https://apt.002599.xyz/web/cn.zqbb.hello.jailport
 
+Package: cn.zqbb.hello.jailport
+Architecture: iphoneos-arm64e
+Version: 1.0.6-2
+Section: Applications
+Maintainer: zqbb
+Installed-Size: 1520
+Depends: firmware (>= 15.0), apt, dpkg, coreutils, tar
+Filename: ./debs/iphoneos-arm64e/cn.zqbb.hello.jailport_1.0.6-2_iphoneos-arm64e_20261218-0930_ba3e68d9c8df43b62f8bbf2d7d10aa67e6542aa2aa09e05d1ea95206a2d0a4c5.deb
+Size: 592172
+MD5sum: 6ec1fa25b0bb0a5c9339e7417de1905e
+SHA1: df59bb6d47a4a1f7ba0f87967adee499ff5d36c0
+SHA256: ba3e68d9c8df43b62f8bbf2d7d10aa67e6542aa2aa09e05d1ea95206a2d0a4c5
+SHA512: 86733a27d9c1d9541cb2a93ec9a283f99f025888db43bdbdfbe153049320ce12d3d6c65fca2b483d877feac496731cf79d60a3210e7902c3c5a1c50991d045f8
+Description: 越狱插件、依赖与文件的可视化备份和恢复
+Name: HelloJailPort
+Author: zqbb
+Icon: https://apt.002599.xyz/web/icon/cn.zqbb.hello.jailport.png
+SileoDepiction: https://apt.002599.xyz/web/cn.zqbb.hello.jailport
+
 Package: cn.zqbb.hello.keyboard.ai
 Architecture: iphoneos-arm
 Version: 6.6.6-10
@@ -2640,6 +2659,26 @@ Icon: https://apt.002599.xyz/web/icon/cn.zqbb.novakeylite.png
 SileoDepiction: https://apt.002599.xyz/web/cn.zqbb.novakeylite
 
 Package: cn.zqbb.novakeylite
+Architecture: iphoneos-arm64
+Version: 1.3.3
+Section: Tweaks
+Maintainer: zqbb
+Installed-Size: 884
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: cn.octoforce.squidextender, com.squidforce.squidextender
+Filename: ./debs/iphoneos-arm64/cn.zqbb.novakeylite_1.3.3_iphoneos-arm64_20261218-0930_2b58c2a1adfceba51a71858d52cd264787829bb91405c0b8d808909bf12361e3.deb
+Size: 154566
+MD5sum: 72a2e972bc20e6c45ea5e417fdcaaaa3
+SHA1: 3e9272bf31881830239802371e61ae20c6958b9c
+SHA256: 2b58c2a1adfceba51a71858d52cd264787829bb91405c0b8d808909bf12361e3
+SHA512: 979c6ac5e9df2ec0d8585f6d43ba2bc7b90f391d7621735d8e492ff95800e756590f0b73b04befd477d7a030233cf665fc983a2880c02b2a24c6f0c308a5b149
+Description: 自定义系统键盘快捷栏，支持逐键手势、文本编辑和可选的 HelloKbAI 人物菜单。
+Name: Hello NovaKeyLite
+Author: zqbb
+Icon: https://apt.002599.xyz/web/icon/cn.zqbb.novakeylite.png
+SileoDepiction: https://apt.002599.xyz/web/cn.zqbb.novakeylite
+
+Package: cn.zqbb.novakeylite
 Architecture: iphoneos-arm64e
 Version: 1.3.0
 Section: Tweaks
@@ -2672,6 +2711,26 @@ MD5sum: fd0bb471b203fa64f58e71470ace436e
 SHA1: 2dd7f54a8ff7c4638344dfd0f4eb17b20ee08b1a
 SHA256: 09dbb4b38208bdc2150addcdff6681cd9b0a8e117b281d9afd72890a6e3aff70
 SHA512: 38f9958ed0114c4189164a0dcbe0e275989f5d2cb3d8c6c483f3ed57d9da975501b4082d894d9581616c5a1caf8c64aa6e8ef99b07e6945a65378e0375489cef
+Description: 自定义系统键盘快捷栏，支持逐键手势、文本编辑和可选的 HelloKbAI 人物菜单。
+Name: Hello NovaKeyLite
+Author: zqbb
+Icon: https://apt.002599.xyz/web/icon/cn.zqbb.novakeylite.png
+SileoDepiction: https://apt.002599.xyz/web/cn.zqbb.novakeylite
+
+Package: cn.zqbb.novakeylite
+Architecture: iphoneos-arm64e
+Version: 1.3.3
+Section: Tweaks
+Maintainer: zqbb
+Installed-Size: 864
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: cn.octoforce.squidextender, com.squidforce.squidextender
+Filename: ./debs/iphoneos-arm64e/cn.zqbb.novakeylite_1.3.3_iphoneos-arm64e_20261218-0930_7f07463fdcb8d15aeb81345241df25e9e7e35e80a98356db61f8232f4d48e1ab.deb
+Size: 159204
+MD5sum: 8d794cc43d949cff476f077565cb2718
+SHA1: e710d3d29f36b337b317f5cfde7f467ae751f71d
+SHA256: 7f07463fdcb8d15aeb81345241df25e9e7e35e80a98356db61f8232f4d48e1ab
+SHA512: 42533b116391d5a7ba84d0187987726287d58a2a93b9a1e2a962f3238fe7125518cffa9ecb5d2cd703d7e07f4c497407410f3dccf453968d89fa29c9f07c46e5
 Description: 自定义系统键盘快捷栏，支持逐键手势、文本编辑和可选的 HelloKbAI 人物菜单。
 Name: Hello NovaKeyLite
 Author: zqbb
