@@ -956,6 +956,42 @@ Author: zqbb
 Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.dynamiclandbye
 SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.dynamiclandbye
 
+Package: cn.zqbb.hello.gitfari
+Architecture: iphoneos-arm64
+Version: 1.1.6
+Section: Tweaks
+Maintainer: zqbb
+Installed-Size: 368
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 16.0)
+Filename: ./debs/iphoneos-arm64/cn.zqbb.hello.gitfari_1.1.6_iphoneos-arm64_20261218-1614_c590d15ca4add0f150cabde90cc5ae1a99ea8cdeb475fb99d3359f9cacbde92f.deb
+Size: 43762
+MD5sum: ebba2aec3c21f0375ac1822935cd68d2
+SHA1: f75adbe30a59d3668a22749b8270ac57f46285a0
+SHA256: c590d15ca4add0f150cabde90cc5ae1a99ea8cdeb475fb99d3359f9cacbde92f
+SHA512: 83463e0a4312cb9d3ac5b7aaf07b979f8cb36e03b41080986f61c7e215a9625fc335ee3fa16c7e8059b623e9274fc79cd59cbd1ece1a751958fb4c8c63198b28
+Description: 修复旧版 Safari 打开 GitHub 仓库时内容加载不全、提交时间缺失和菜单无响应的问题。
+Name: Hello GitFari
+Author: zqbb
+SileoDepiction: https://apt.002599.xyz/web/cn.zqbb.hello.gitfari
+
+Package: cn.zqbb.hello.gitfari
+Architecture: iphoneos-arm64e
+Version: 1.1.6
+Section: Tweaks
+Maintainer: zqbb
+Installed-Size: 368
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 16.0)
+Filename: ./debs/iphoneos-arm64e/cn.zqbb.hello.gitfari_1.1.6_iphoneos-arm64e_20261218-1614_23fbfad1e8b668f443431cb20c01822ed1678d28033ba2ba9cbaabff32034fb6.deb
+Size: 43684
+MD5sum: cc53a101aa62a034d6a06d69deb5ef7c
+SHA1: 5108f641cb655e85a5388e3906797ad29faf93e7
+SHA256: 23fbfad1e8b668f443431cb20c01822ed1678d28033ba2ba9cbaabff32034fb6
+SHA512: ceebe69bf20a819fcf193952919e6a8670b75040e3111e2a7385ff23d0836e190e263abce6dc61d50521f695d4ad1a0e629ffce051bef277170b2012818bc8f3
+Description: 修复旧版 Safari 打开 GitHub 仓库时内容加载不全、提交时间缺失和菜单无响应的问题。
+Name: Hello GitFari
+Author: zqbb
+SileoDepiction: https://apt.002599.xyz/web/cn.zqbb.hello.gitfari
+
 Package: cn.zqbb.hello.gradientsound
 Architecture: iphoneos-arm64
 Version: 0.0.1
