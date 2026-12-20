@@ -1744,6 +1744,25 @@ Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.quick.panel.png
 SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.quick.panel
 
 Package: cn.zqbb.hello.quick.panel
+Architecture: iphoneos-arm64
+Version: 1.6.0-8
+Section: zqbb Tweaks
+Maintainer: zqbb
+Installed-Size: 17528
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.libsandy
+Filename: ./debs/iphoneos-arm64/cn.zqbb.hello.quick.panel_1.6.0-8_iphoneos-arm64_20261220-0615_699197c8afca02c7539080134867e13e0e9a67dce6b4b30ceb0e9123531013c6.deb
+Size: 4623414
+MD5sum: afce4f0d8add60f987b64a05787d1c39
+SHA1: 2fae1e0e2dca95412675505091bd1423dd33cee3
+SHA256: 699197c8afca02c7539080134867e13e0e9a67dce6b4b30ceb0e9123531013c6
+SHA512: dd0c280e8381f10274a65db970f2062e200c0ad82ba384e7a299a037bfa3b416ce049462d2e906b5a926fb66530749dd67fafb61d71c02aae1d913ee70ca2788
+Description: 快捷面板~
+Name: Hello QuickPanel
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.quick.panel.png
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.quick.panel
+
+Package: cn.zqbb.hello.quick.panel
 Architecture: iphoneos-arm64e
 Version: 1.5.0-2
 Section: zqbb Tweaks
@@ -1933,6 +1952,25 @@ Author: zqbb
 Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.quick.panel.png
 SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.quick.panel
 
+Package: cn.zqbb.hello.quick.panel
+Architecture: iphoneos-arm64e
+Version: 1.6.0-8
+Section: zqbb Tweaks
+Maintainer: zqbb
+Installed-Size: 17512
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.libsandy
+Filename: ./debs/iphoneos-arm64e/cn.zqbb.hello.quick.panel_1.6.0-8_iphoneos-arm64e_20261220-0615_0745616f8a6c5c33d45a0487749a7d9d11688578db915f121f8b7d4b4d003a76.deb
+Size: 4612098
+MD5sum: 1de4a01988241992c916b3d78125d9a5
+SHA1: 322a582f7b297cfb3bf44754957585ef2b98da8f
+SHA256: 0745616f8a6c5c33d45a0487749a7d9d11688578db915f121f8b7d4b4d003a76
+SHA512: 27381381b45891d677a53f9b368d8dcac049d326e9365079bde4b942581c7edb46dbd4fc9ccc8d99c49890243dd40ae6a29c91e6610a77a3bfe51d25792f9880
+Description: 快捷面板~
+Name: Hello QuickPanel
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.quick.panel.png
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.quick.panel
+
 Package: cn.zqbb.hello.tim
 Architecture: iphoneos-arm64
 Version: 1.1
@@ -2027,6 +2065,25 @@ Icon: https://apt.002599.xyz/web/icon/cn.zqbb.hellomarkup.png
 SileoDepiction: https://apt.002599.xyz/web/cn.zqbb.hellomarkup
 
 Package: cn.zqbb.hellomarkup
+Architecture: iphoneos-arm64
+Version: 1.1.2
+Section: Tweaks
+Maintainer: zqbb
+Installed-Size: 664
+Depends: mobilesubstrate, firmware (>= 15.0), cn.zqbb.hello.keyboard.ai | com.zqbb.hello.keyboard.ai
+Filename: ./debs/iphoneos-arm64/cn.zqbb.hellomarkup_1.1.2_iphoneos-arm64_20261220-0615_34e3cd1d257219f083a380a7231ff23fc998147fe044645da418b4e475770ae5.deb
+Size: 148528
+MD5sum: 0e832df0487bbfd05468638ae45bcc8e
+SHA1: d11372f6b86863839946073a2704f09e687b1d17
+SHA256: 34e3cd1d257219f083a380a7231ff23fc998147fe044645da418b4e475770ae5
+SHA512: 3ace9432c12aae24fe00e051bca30296903da74e4ce571637a5f3ed91590cb0df4286ad3738e261262fb0b15ee5363f71f55d2c9a1e0165ccc10ccb2a9027a69
+Description: 在 HelloKbAI 全屏截图和选区中添加箭头、文字、矩形和马赛克。
+Name: HelloMarkup
+Author: zqbb
+Icon: https://apt.002599.xyz/web/icon/cn.zqbb.hellomarkup.png
+SileoDepiction: https://apt.002599.xyz/web/cn.zqbb.hellomarkup
+
+Package: cn.zqbb.hellomarkup
 Architecture: iphoneos-arm64e
 Version: 1.0.13
 Section: Tweaks
@@ -2058,6 +2115,25 @@ MD5sum: 7d4caf84c03e8da175e19b19bb231a79
 SHA1: 8d4fe8bd18d538eb69af428ffebc567ede53eebb
 SHA256: d98ba8437b65d8fae7826860a43ef733b7f1effaff928280d372a3432ce73d77
 SHA512: 46252b8de33604554cfa0f76bd3077557d35abf3664f40da3f9f5c5ac348c746bd9a49c767c6f7ef06916372c8f717744859971c79abbd9bfc8331888e64c410
+Description: 在 HelloKbAI 全屏截图和选区中添加箭头、文字、矩形和马赛克。
+Name: HelloMarkup
+Author: zqbb
+Icon: https://apt.002599.xyz/web/icon/cn.zqbb.hellomarkup.png
+SileoDepiction: https://apt.002599.xyz/web/cn.zqbb.hellomarkup
+
+Package: cn.zqbb.hellomarkup
+Architecture: iphoneos-arm64e
+Version: 1.1.2
+Section: Tweaks
+Maintainer: zqbb
+Installed-Size: 664
+Depends: mobilesubstrate, firmware (>= 15.0), cn.zqbb.hello.keyboard.ai | com.zqbb.hello.keyboard.ai
+Filename: ./debs/iphoneos-arm64e/cn.zqbb.hellomarkup_1.1.2_iphoneos-arm64e_20261220-0615_2236d5330cee88f518eaf834ea8dfabd90c3b47e15d949cb9632b89756898a59.deb
+Size: 141454
+MD5sum: 6c9238ee8e80224cfd35c1682c0c117a
+SHA1: 070f2d720747606ce2b6e5956da85c596e799480
+SHA256: 2236d5330cee88f518eaf834ea8dfabd90c3b47e15d949cb9632b89756898a59
+SHA512: 5803746cc78cd439d49fc667d0ea9b931d12b789bba396c3f596653292763ac6c7f3586c035e4c8754f511fa5b5fc5fb3dabf1b843b1f8da9315c1b5f582c0da
 Description: 在 HelloKbAI 全屏截图和选区中添加箭头、文字、矩形和马赛克。
 Name: HelloMarkup
 Author: zqbb
