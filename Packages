@@ -912,6 +912,24 @@ SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.bundleid
 
 Package: cn.zqbb.hello.bundleid
 Architecture: iphoneos-arm64
+Version: 1.6.2-11
+Section: zqbb Tweaks
+Maintainer: zqbb
+Installed-Size: 32940
+Filename: ./debs/iphoneos-arm64/cn.zqbb.hello.bundleid_1.6.2-11_iphoneos-arm64_20261223-1714_79faf2a093b6f0f5852a5d85a64c99354340e05c8482260efc2e9171899faa3a.deb
+Size: 8744746
+MD5sum: 0b85e718677637f2e4d54af88600b2b2
+SHA1: 7b3eedbfa1e52a3a9d9595583f93940aa9caf7f8
+SHA256: 79faf2a093b6f0f5852a5d85a64c99354340e05c8482260efc2e9171899faa3a
+SHA512: 5b02f949bfabbe8b4d092377973c3ed40bc3e61f0eae6a08a84229e11a688e6b459e216582aec5f8f4f4bf708dcae12eaf41a4a61c60943d31fa39fbff562dd1
+Description: 伪装越狱和巨魔应用，让商店应用更难检测越狱!
+Name: HelloBundleID
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.bundleid.png
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.bundleid
+
+Package: cn.zqbb.hello.bundleid
+Architecture: iphoneos-arm64
 Version: 1.6.2-6
 Section: zqbb Tweaks
 Maintainer: zqbb
@@ -940,6 +958,24 @@ MD5sum: 9e4df0f1192f79b88f9665d0905efc9d
 SHA1: 3159317316b2bcbb316e70839314c067ad177a95
 SHA256: 83535a9073b8d4af3d7aac5418e6afa1f99d9d9ebe4014b7ad53bd4a525657f7
 SHA512: a897d556f01bfa293c8daa67cadc5e51a1e87db2e4639e8d2fcfeae433fa4914b640895f6add830e1476936a935d0512c48d3228741dd284bc750db8367ee61c
+Description: 伪装越狱和巨魔应用，让商店应用更难检测越狱!
+Name: HelloBundleID
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.bundleid.png
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.bundleid
+
+Package: cn.zqbb.hello.bundleid
+Architecture: iphoneos-arm64e
+Version: 1.6.2-11
+Section: zqbb Tweaks
+Maintainer: zqbb
+Installed-Size: 32712
+Filename: ./debs/iphoneos-arm64e/cn.zqbb.hello.bundleid_1.6.2-11_iphoneos-arm64e_20261223-1714_31d02fdb55c7d8bda195b6186b31c92574bf4f05ea5e630d27113ddeb86e31ce.deb
+Size: 8625200
+MD5sum: 77322469f1c7994b932b4dac8a95c21f
+SHA1: 9f7fe14e934283a7d849d380e2311c9153c9bf84
+SHA256: 31d02fdb55c7d8bda195b6186b31c92574bf4f05ea5e630d27113ddeb86e31ce
+SHA512: 0cd43d9aa16acdca9608de8ddfacc65ff9baeacdab76ea19d5d84d890d7f0723c6f03b9b8595c896d084b206e4e34aa7aa9be90152018d9dbda40e47d7dfc63c
 Description: 伪装越狱和巨魔应用，让商店应用更难检测越狱!
 Name: HelloBundleID
 Author: zqbb
@@ -2771,6 +2807,26 @@ Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.holdcpu
 SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.holdcpu
 
 Package: cn.zqbb.holdcpu
+Architecture: iphoneos-arm64
+Version: 2.6.1-23
+Section: zqbb Tweaks
+Maintainer: zqbb
+Installed-Size: 13056
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 15.0), preferenceloader, com.opa334.ccsupport, com.opa334.libsandy
+Conflicts: com.yourepo.0xash.powercuff, byg.iosios.net.powercuff, com.dao.powercuff, com.rpetrich.powercuff, com.yourepo.0xash.devicemonitor, com.yourepo.0xash.fuckthermal, com.shadow.fuckthermal, com.dao.fuckthermal, byg.iosios.net.monitor, byg.iosios.net.disablethermalmonitord, com.nan.disablethermalmonitord
+Filename: ./debs/iphoneos-arm64/cn.zqbb.holdcpu_2.6.1-23_iphoneos-arm64_20261223-1714_53938ab0fcdb8b30dcaf4a84054680492b2e28e54ef27adaf5f313bd291f2bc9.deb
+Size: 3756000
+MD5sum: 38f4b0c40abfd148497e4de266d9c90c
+SHA1: 29fdc909f7645518f11eb9474883a569eb98ce79
+SHA256: 53938ab0fcdb8b30dcaf4a84054680492b2e28e54ef27adaf5f313bd291f2bc9
+SHA512: 06627d049c17ae065c3a894e87152aed35e030d93a4080767521a378528c97cba4921c9418b8e620ae4f4ca52bde5e496f848bb99bc41a5284276a4d9e1f69b9
+Description: (解除温控) (锁定低电量CPU频率)
+Name: Hello CPU
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.holdcpu
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.holdcpu
+
+Package: cn.zqbb.holdcpu
 Architecture: iphoneos-arm64e
 Version: 2.2.0-12
 Section: Tweaks
@@ -2964,6 +3020,26 @@ MD5sum: 1c36b2e0057973c59e61bd0f32c027b7
 SHA1: b02df970bd51a8cd0beafc0bfd740ec31d376547
 SHA256: fa1d6aec16bc20f1f6cf86921fdc948a0a7fb872c894036ddefa77f0cf989ec3
 SHA512: 30dacadfc53f04b4eeefec9c8c74138c2e683b85590e9850653c2e23f9c7b75a0ab6cf48a9f70810115eeafc0f841c593046a50a5f6000c2ede8f2ee527b37fb
+Description: (解除温控) (锁定低电量CPU频率)
+Name: Hello CPU
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.holdcpu
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.holdcpu
+
+Package: cn.zqbb.holdcpu
+Architecture: iphoneos-arm64e
+Version: 2.6.1-23
+Section: zqbb Tweaks
+Maintainer: zqbb
+Installed-Size: 12992
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 15.0), preferenceloader, com.opa334.ccsupport, com.opa334.libsandy
+Conflicts: com.yourepo.0xash.powercuff, byg.iosios.net.powercuff, com.dao.powercuff, com.rpetrich.powercuff, com.yourepo.0xash.devicemonitor, com.yourepo.0xash.fuckthermal, com.shadow.fuckthermal, com.dao.fuckthermal, byg.iosios.net.monitor, byg.iosios.net.disablethermalmonitord, com.nan.disablethermalmonitord
+Filename: ./debs/iphoneos-arm64e/cn.zqbb.holdcpu_2.6.1-23_iphoneos-arm64e_20261223-1714_b418b10c7b24e452db93ac8036dd0190bdd04cfb91b32085a6de32ce5be38958.deb
+Size: 3846404
+MD5sum: 2e10dec9aa29b95fb5f83d863a644b9c
+SHA1: fe7e81c40a2e5d4dd1ac4333076b9229c13d9184
+SHA256: b418b10c7b24e452db93ac8036dd0190bdd04cfb91b32085a6de32ce5be38958
+SHA512: 7e4ba26b6f82621f5034a8314dee4f650fabf213c87b93c18cef37fda53582169b8788a45d1e8b6192394b68db16de7fb0629ed2537f682718ec1208c998bd28
 Description: (解除温控) (锁定低电量CPU频率)
 Name: Hello CPU
 Author: zqbb
