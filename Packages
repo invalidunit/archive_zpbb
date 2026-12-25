@@ -3401,6 +3401,26 @@ SileoDepiction: https://apt.002599.xyz/web/cn.zqbb.novakeylite
 
 Package: cn.zqbb.novakeylite
 Architecture: iphoneos-arm64
+Version: 1.3.15
+Section: Tweaks
+Maintainer: zqbb
+Installed-Size: 1000
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: cn.octoforce.squidextender, com.squidforce.squidextender
+Filename: ./debs/iphoneos-arm64/cn.zqbb.novakeylite_1.3.15_iphoneos-arm64_20261225-1340_932e4daac477543402f34eaa18fb9805e056c93d31b84acc933f02784b5d443c.deb
+Size: 192060
+MD5sum: f858811e20150bcffd8faf335d8881cf
+SHA1: f4fe50a9d31d49fdf8e56c094f884f9a208853e6
+SHA256: 932e4daac477543402f34eaa18fb9805e056c93d31b84acc933f02784b5d443c
+SHA512: 84f80844c229ac8b3a79b050a70aceeb67773d7f995267d5c77dcfa8c3f698ab66c457ca527e7543e58f09926d142fec589558eae92165bdc4bfd646a51124eb
+Description: 自定义系统键盘快捷栏，支持逐键手势、文本编辑和可选的 HelloKbAI 人物菜单。
+Name: Hello NovaKeyLite
+Author: zqbb
+Icon: https://apt.002599.xyz/web/icon/cn.zqbb.novakeylite.png
+SileoDepiction: https://apt.002599.xyz/web/cn.zqbb.novakeylite
+
+Package: cn.zqbb.novakeylite
+Architecture: iphoneos-arm64
 Version: 1.3.2
 Section: Tweaks
 Maintainer: zqbb
@@ -3492,6 +3512,26 @@ MD5sum: 16eaae1beadfd48073ae9717255c2671
 SHA1: f3fe7f1918584f5c685e74b8db0172c57e66a19f
 SHA256: 19b7d0f3b1c5d679fe43855a26c4fe41a690fb21bb176e1ea6e3fa54544c6dbe
 SHA512: d007a10e927f3d457fd2b44dc14ce254a220fb929e529ce66c6a44d64c699d27c24e2619cda46e55b43fcce1b4a9d141ecd46eeea8549f571adcee3759929b01
+Description: 自定义系统键盘快捷栏，支持逐键手势、文本编辑和可选的 HelloKbAI 人物菜单。
+Name: Hello NovaKeyLite
+Author: zqbb
+Icon: https://apt.002599.xyz/web/icon/cn.zqbb.novakeylite.png
+SileoDepiction: https://apt.002599.xyz/web/cn.zqbb.novakeylite
+
+Package: cn.zqbb.novakeylite
+Architecture: iphoneos-arm64e
+Version: 1.3.15
+Section: Tweaks
+Maintainer: zqbb
+Installed-Size: 984
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: cn.octoforce.squidextender, com.squidforce.squidextender
+Filename: ./debs/iphoneos-arm64e/cn.zqbb.novakeylite_1.3.15_iphoneos-arm64e_20261225-1340_ec3533752a00a6871af99bfacc3ebea6cdfaafd0828d5de634e1db12062c6fc3.deb
+Size: 189258
+MD5sum: fd120837975b96089a8487e7c95d76ac
+SHA1: 19272a6a9243893842b99f152f62dcd82a29286c
+SHA256: ec3533752a00a6871af99bfacc3ebea6cdfaafd0828d5de634e1db12062c6fc3
+SHA512: 2cb8841d05b26b2883c6ba93787455f084ffc1884f5d9f4dcf442d52b5e689f1a26b8697918d3c816ee44b8efeecded943647aa138067de7a20c8c5cea50f743
 Description: 自定义系统键盘快捷栏，支持逐键手势、文本编辑和可选的 HelloKbAI 人物菜单。
 Name: Hello NovaKeyLite
 Author: zqbb
