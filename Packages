@@ -1122,6 +1122,24 @@ SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.bundleid
 
 Package: cn.zqbb.hello.bundleid
 Architecture: iphoneos-arm64
+Version: 1.6.2-20
+Section: zqbb Tweaks
+Maintainer: zqbb
+Installed-Size: 34628
+Filename: ./debs/iphoneos-arm64/cn.zqbb.hello.bundleid_1.6.2-20_iphoneos-arm64_20270102-0602_fc7ac15466b9a74ca72a044047acc8f4794d9b5fcb49091296b66d9556464d6a.deb
+Size: 9146140
+MD5sum: d3f96ea92bc88b50b2e673a466692029
+SHA1: f201803e114fd35f21c9701b0f792fd10d881dc8
+SHA256: fc7ac15466b9a74ca72a044047acc8f4794d9b5fcb49091296b66d9556464d6a
+SHA512: 81bfcddbd9660dd1d793e7063083b3b2817deb94b09397ada73830f08a7d67cf93d14919b65fbf7040f16a5d1258d95839a344861b001bcf689540fc2d8abbca
+Description: 伪装越狱和巨魔应用，让商店应用更难检测越狱!
+Name: HelloBundleID
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.bundleid.png
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.bundleid
+
+Package: cn.zqbb.hello.bundleid
+Architecture: iphoneos-arm64
 Version: 1.6.2-6
 Section: zqbb Tweaks
 Maintainer: zqbb
@@ -1222,6 +1240,24 @@ MD5sum: 302b41b58283300b298665037cb841c5
 SHA1: 4d0a541700fcbe7c5ffc9d303ded988dec1df4b4
 SHA256: 0ee1447d443c112c1646666c6b25af5ab8c16feb64cf5896fcdce0cef80c0138
 SHA512: a5cf583ecc16d83c7bc4424514b7a90cb2f45a450b54b026a8621ff7458b17d86b190491937e6957af6139c7bf2dc552b2f155d2016ac81f08b3c084893ae590
+Description: 伪装越狱和巨魔应用，让商店应用更难检测越狱!
+Name: HelloBundleID
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.bundleid.png
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.bundleid
+
+Package: cn.zqbb.hello.bundleid
+Architecture: iphoneos-arm64e
+Version: 1.6.2-20
+Section: zqbb Tweaks
+Maintainer: zqbb
+Installed-Size: 34464
+Filename: ./debs/iphoneos-arm64e/cn.zqbb.hello.bundleid_1.6.2-20_iphoneos-arm64e_20270102-0602_eeacad527a63b4f9b8b29db3c7beadff41db31daef793878b3a4d26344919b8c.deb
+Size: 9405620
+MD5sum: d123c14723b746771fb6df987223f15f
+SHA1: 0c272d69660b613b9511e119d3fb55e7711795a5
+SHA256: eeacad527a63b4f9b8b29db3c7beadff41db31daef793878b3a4d26344919b8c
+SHA512: fd57d6979282ae735728de362427fab8eb5fa99c4cfe3679a8c4ef3f8498e9ce5accd2f0dd8ab99e4a92ff6958514b1e9a6d5322bd3f32a34738bec9c03efb44
 Description: 伪装越狱和巨魔应用，让商店应用更难检测越狱!
 Name: HelloBundleID
 Author: zqbb
